@@ -1,0 +1,68 @@
+{
+  "appName": "QuiZippy",
+  "packageName": "com.quizippy.app",
+  "tagline": "Fast-paced quizzes, fresh daily challenges, and the joy of building your Daily Streak.",
+  "latestRelease": {
+    "version": "1.0.0",
+    "versionCode": 1,
+    "releaseDate": "December 20, 2026",
+    "apkSize": "Add your APK file size",
+    "minAndroid": "Android 8.0+",
+    "apkDownloadUrl": "https://github.com/gtsaheb387-a11y/QuiZippy/releases/latest/download/app-release.1.apk",
+    "releasePageUrl": "https://github.com/gtsaheb387-a11y/QuiZippy/releases/latest",
+    "sha256": ""
+  },
+  "links": {
+    "githubReleasesUrl": "https://github.com/gtsaheb387-a11y/QuiZippy/releases",
+    "githubRepoUrl": "https://github.com/gtsaheb387-a11y/QuiZippy",
+    "contactEmail": "",
+    "privacyLastUpdated": "December 20, 2026"
+  },
+  "screenshots": [
+    {
+      "id": "home",
+      "title": "QuiZippy screenshot 1",
+      "caption": "",
+      "imageUrl": "./assets/aistudio/Screenshot_20261224_200244_906c9595.jpg"
+    },
+    {
+      "id": "quiz",
+      "title": "QuiZippy screenshot 2",
+      "caption": "",
+      "imageUrl": "./assets/aistudio/Screenshot_20261224_201025_513b9223.jpg"
+    },
+    {
+      "id": "result",
+      "title": "QuiZippy screenshot 3",
+      "caption": "",
+      "imageUrl": "./assets/aistudio/Screenshot_20261224_200615_70cd255f.jpg"
+    },
+    {
+      "id": "streak",
+      "title": "QuiZippy screenshot 4",
+      "caption": "",
+      "imageUrl": "./assets/aistudio/Screenshot_20261224_200636_66d26e79.jpg"
+    },
+    {
+      "id": "profile",
+      "title": "QuiZippy screenshot 5",
+      "caption": "",
+      "imageUrl": "./assets/aistudio/file_00000000974492a7bda9a5b96793e42a_b61675a0.png"
+    }
+  ],
+  "history": [
+    {
+      "version": "1.0.0",
+      "releaseDate": "December 20, 2026",
+      "apkSize": "—",
+      "downloadUrl": "https://github.com/gtsaheb387-a11y/QuiZippy/releases/latest/download/app-release.1.apk",
+      "isLatest": true,
+      "summary": "Official first public release of QuiZippy.",
+      "changes": [
+        { "type": "new", "text": "Direct and secure APK download via GitHub Releases." },
+        { "type": "improved", "text": "Fast loading and mobile-friendly interface for Android devices." },
+        { "type": "improved", "text": "Smoother quiz performance and scoring experience." }
+      ]
+    }
+  ]
+}

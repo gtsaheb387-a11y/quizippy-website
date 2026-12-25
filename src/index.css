@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", "DM Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Outfit", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #050914;
+  --color-navy-900: #091124;
+  --color-navy-850: #0c162e;
+  --color-navy-800: #111f40;
+  --color-navy-700: #1a2d57;
+
+  --color-gold-300: #f9dfa0;
+  --color-gold-400: #f2c85b;
+  --color-gold-500: #e5b84b;
+  --color-gold-600: #c8972c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #050914;
+    color: #f4f6fb;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: #050914;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #f2c85b;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle gold sheen gradient for the primary Download APK CTA */
+.btn-gold {
+  background: linear-gradient(135deg, #f7d472 0%, #e5b84b 48%, #c99422 100%);
+  color: #070d1c;
+  box-shadow: 0 12px 32px -12px rgba(229, 184, 75, 0.55), inset 0 1px 0 rgba(255, 250, 224, 0.55);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-gold:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow: 0 16px 38px -12px rgba(242, 200, 91, 0.65), inset 0 1px 0 rgba(255, 250, 224, 0.7);
+}
+
+.btn-gold:active {
+  transform: translateY(0);
+  filter: brightness(0.98);
+}
+
+.hairline-gold {
+  border-color: rgba(229, 184, 75, 0.16);
+}
+
+.surface-navy {
+  background: linear-gradient(180deg, rgba(14, 25, 52, 0.88) 0%, rgba(9, 17, 36, 0.94) 100%);
+  border: 1px solid rgba(229, 184, 75, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn-gold,
+  .btn-gold:hover {
+    transition: none;
+    transform: none;
+  }
+}
